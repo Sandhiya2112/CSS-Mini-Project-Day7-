@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Mini Project(Day7)</title>
+    <style>
+    /*task1*/
+     nav {
+            background: #333;
+            padding: 15px 20px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+        }
+
+        nav ul li {
+            margin-left: 25px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+            font-size: 16px;
+            font-weight: 500;
+            padding: 8px 12px;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            background: #555;
+            border-radius: 5px;
+        }
+
+        /* Logo on the left */
+        .logo {
+            margin-right: auto;
+            font-size: 20px;
+            color: white;
+            font-weight: bold;
+        }
+/*task2*/
+.card1  {
+            height: 80vh;
+             max-width: 600px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(to right, #4facfe, #00f2fe);
+        }
+
+ .login-box {
+            width: 320px;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+
+        .login-box h2 {
+            margin-bottom: 20px;
+            font-size: 24px;
+        }
+
+        .login-box input {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 15px;
+        }
+
+        .login-box button {
+            width: 100%;
+            padding: 12px;
+            background: #4a8efc;
+            color: white;
+            font-size: 16px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            margin-top: 10px;
+            transition: 0.3s;
+        }
+
+        .login-box button:hover {
+            background: #2f6be0;
+        }
+/*task3*/        
+ h1 {
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    .gallery {
+        display: flex;
+        flex-wrap: wrap;          
+        text-align: center;
+        gap: 15px;                
+    }
+
+    .gallery img {
+        width: 350px;
+        height: 290px;
+        object-fit: cover;
+        border-radius: 8px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+/*task4*/
+ .cards {
+            margin: 0;
+            padding: 0;
+            height: 80vh;
+            display: flex;
+            max-width: 500px;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(to right, #ff9a56, #ff7f50);
+            font-family: Arial, sans-serif;
+        }
+
+        .card {
+            background: white;
+            width: 320px;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        }
+
+        h2 {
+            margin: 0 0 15px;
+        }
+
+        p {
+            color: #555;
+            font-size: 16px;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            background: #ff6a2a;
+            color: white;
+            padding: 12px 40px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #e55915;
+        }
+/*task5*/
+.pricing-container {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            align-items: flex-start;
+        }
+
+        .pricing-card {
+            background: white;
+            width: 280px;
+            padding: 25px;
+            text-align: center;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .highlight {
+            background: linear-gradient(135deg, #6a5af9, #8f7bff);
+            color: white;
+        }
+
+        h2 {
+            margin-top: 0;
+        }
+
+        .price {
+            font-size: 32px;
+            font-weight: bold;
+            margin: 15px 0;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+            margin: 15px 0;
+        }
+
+        ul li {
+            margin: 8px 0;
+        }
+
+        .btn {
+            margin-top: 15px;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 8px;
+            background: #333;
+            color: white;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .highlight .btn {
+            background: white;
+            color: #6a5af9;
+        }
+
+        .btn:hover {
+            opacity: 0.8;
+        }
+/*task6*/
+  .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 40px;
+            background: linear-gradient(to right, #4a90e2, #0077cc);
+            color: white;
+        }
+
+        /* Logo */
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        /* Nav Links */
+        .nav-links {
+            display: flex;
+            gap: 25px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: white;
+            font-size: 17px;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #ffe082; /* gold shade */
+        }
+/*task7*/
+.form-container {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            padding: 20px;
+        }
+
+        /* Individual Forms */
+        .form-box {
+            background: #fff;
+            width: 300px;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .form-box h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .form-box input {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            font-size: 15px;
+        }
+
+        /* Buttons */
+        .form-box button {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            background: #4a90e2;
+            color: white;
+            font-size: 16px;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .form-box button:hover {
+            background: #357ac8;
+        }
+/*task8*/
+ /* Flex container */
+        .contact-container {
+            display: flex;
+            gap: 30px;
+            padding: 25px;
+            background: #fff;
+            border: 2px solid #d6dce5;
+            border-radius: 12px;
+        }
+
+        /* Map section */
+        .map-box {
+            flex: 1;
+            border: 2px solid #ccc;
+            border-radius: 10px;
+            overflow: hidden;
+            background: #e9eef7;
+        }
+
+        /* Form section */
+        .form-box {
+            flex: 1;
+            padding: 20px;
+            border: 2px solid #ccc;
+            border-radius: 10px;
+            background: #f9fbff;
+        }
+
+        .form-box h2 {
+            margin-bottom: 20px;
+        }
+
+        .form-box input,
+        .form-box textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 12px 0;
+            border: 1px solid #999;
+            border-radius: 8px;
+            font-size: 15px;
+        }
+
+        .form-box button {
+            width: 100%;
+            padding: 12px;
+            font-size: 16px;
+            border: none;
+            background: #4a90e2;
+            color: white;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .form-box button:hover {
+            background: #357ac8;
+        }
+
+    </style>
+</head>
+<body>
+<h1>Mini Project 1 : Building a Navigation Bar</h1>
+  <nav>
+        <ul>
+            <li class="logo">MyWebsite</li>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+<h1>Mini Project 2 : Flexbox Login Form</h1>
+<div class="card1"> 
+ <div class="login-box">
+        <h2>Login</h2>
+
+        <input type="text" placeholder="Username">
+        <input type="password" placeholder="Password">
+
+        <button>Login</button>
+    </div>
+ </div>   
+
+<h1>Mini Project 3: Flexbox Gallery</h1> 
+ <div class="gallery">
+        <img src="image.jpeg" alt="image">
+        <img src="vetri logo2.jpeg" alt="vetri logo2">
+        <img src="cemara.jpeg" alt="cemara">
+        <img src="birds.jpeg" alt="birds">
+        <img src="blazer.png" alt="blazer">
+        <img src="bag.jpeg" alt="bag">
+    </div>
+
+<h1>Mini Project 4 : Centered Card</h1>
+<div class="cards"> 
+ <div class="card">
+        <h2>Welcome to Vetri Tech</h2>
+        <p>Your success starts here. Join us and build your future!</p>
+        <button class="btn">Get Started</button>
+    </div>
+</div>
+
+<h1>Mini Project 5 : Flexbox Pricing Table </h1>
+ <h1 style="text-align:center; margin-bottom:30px;">Our Pricing</h1>
+
+    <div class="pricing-container">
+        
+        <!-- Basic Plan -->
+        <div class="pricing-card">
+            <h2>Basic</h2>
+            <div class="price">$9/mo</div>
+            <ul>
+                <li>✔ 5 Projects</li>
+                <li>✔ Basic Support</li>
+                <li>✔ Email Access</li>
+            </ul>
+            <button class="btn">Choose Plan</button>
+        </div>
+
+        <!-- Standard Plan (Highlighted) -->
+        <div class="pricing-card highlight">
+            <h2>Standard</h2>
+            <div class="price">$19/mo</div>
+            <ul>
+                <li>✔ 15 Projects</li>
+                <li>✔ Priority Support</li>
+                <li>✔ Email & Chat</li>
+            </ul>
+            <button class="btn">Choose Plan</button>
+        </div>
+
+        <!-- Premium Plan -->
+        <div class="pricing-card">
+            <h2>Premium</h2>
+            <div class="price">$29/mo</div>
+            <ul>
+                <li>✔ Unlimited Projects</li>
+                <li>✔ 24/7 Support</li>
+                <li>✔ All Access</li>
+            </ul>
+            <button class="btn">Choose Plan</button>
+        </div>
+
+    </div>
+    
+<h1>Mini Project 6 : Flexbox Navigation Bar</h1>
+    <div class="navbar">
+        <div class="logo">VetriTech</div>
+
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">Services</a>
+            <a href="#">Products</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </div>
+    </div>
+
+<h1> Mini Project 7 : Login + Sign Up Form Side-by-Side  </h1>
+ <h1 style="text-align:center; margin-bottom:35px;">Login & Signup Forms</h1>
+
+    <div class="form-container">
+
+        <!-- Login Form -->
+        <div class="form-box">
+            <h2>Login</h2>
+            <input type="text" placeholder="Username">
+            <input type="password" placeholder="Password">
+            <button>Login</button>
+        </div>
+
+        <!-- Signup Form -->
+        <div class="form-box">
+            <h2>Signup</h2>
+            <input type="text" placeholder="Full Name">
+            <input type="email" placeholder="Email">
+            <input type="password" placeholder="Password">
+            <button>Signup</button>
+        </div>
+
+    </div>
+
+<h1>Mini Project 8: Flexbox Contact Section </h1>
+<h1 style="text-align:center; margin-bottom:30px;">Contact Us</h1>
+
+    <div class="contact-container">
+
+        <!-- Map -->
+        <div class="map-box">
+            <iframe 
+                src="https://maps.google.com/maps?q=India&t=&z=5&ie=UTF8&iwloc=&output=embed"
+                width="100%" height="100%" frameborder="0">
+            </iframe>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="form-box">
+            <h2>Send a Message</h2>
+            <input type="text" placeholder="Your Name">
+            <input type="email" placeholder="Email Address">
+            <textarea rows="5" placeholder="Your Message"></textarea>
+            <button>Submit</button>
+        </div>
+
+    </div>
+
+
+</body>
+</html>
